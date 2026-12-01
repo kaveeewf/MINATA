@@ -22,7 +22,7 @@
     "fs-extra": "^11.1.0",
     "megajs": "^1.1.0",
     "node-fetch": "^2.6.1",
-    "node-id3": "^0"^0.2.9",
+    "node-id3": "^0.2.9",
     "path": "^0.12.7.2.9",
     "node-webpmux": ",
     "pino": "^7.0.5",
